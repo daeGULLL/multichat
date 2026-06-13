@@ -1,0 +1,2 @@
+rootProject.name = 'multichat'
+include 'common', 'server', 'client'
